@@ -1,0 +1,18 @@
+[
+  {
+    "id": "EBD8EMjpNjI",
+    "customerName": "Felix Garcia",
+    "service": "Wash & Fold",
+    "weight": 8,
+    "total": 155,
+    "status": "Claimed"
+  },
+  {
+    "id": "GdowrojKJ7s",
+    "customerName": "Nash Rada",
+    "service": "Self Service",
+    "weight": 8,
+    "total": 105,
+    "status": "Ready"
+  }
+]

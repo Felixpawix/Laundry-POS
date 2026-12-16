@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/style.xsl"?>
+<orders>
+
+  <order>
+    <id>q_Xrx-Hj6jE</id>
+    <customerName>Felix</customerName>
+    <service>Wash &amp; Fold</service>
+    <weight>8</weight>
+    <total>155</total>
+    <status>Claimed</status>
+  </order>
+  <order>
+    <id>X34dEFOBekY</id>
+    <customerName>Felix</customerName>
+    <service>Self Service</service>
+    <weight>8</weight>
+    <total>105</total>
+    <status>Claimed</status>
+  </order>
+  <order>
+    <id>wtdn1jTTR2E</id>
+    <customerName>Felix</customerName>
+    <service>Wash &amp; Fold</service>
+    <weight>9</weight>
+    <total>310</total>
+    <status>Ready</status>
+  </order>
+  <order>
+    <id>58OB0-G-BxI</id>
+    <customerName>Felix</customerName>
+    <service>Self Service</service>
+    <weight>9</weight>
+    <total>260</total>
+    <status>Ready</status>
+  </order>
+</orders>
