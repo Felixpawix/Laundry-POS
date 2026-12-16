@@ -74,4 +74,4 @@ This project aims to simplify laundry shop operations by providing an organized 
 
 ---
 
-**Developed as a College IT Project.**
+**Developed as a College IT Project in course IT 106.**
